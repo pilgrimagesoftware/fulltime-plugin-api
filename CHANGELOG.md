@@ -1,4 +1,18 @@
 
+## [0.3.0] - 2027-01-01
+
+
+### Added
+
+- Add developer and build_date metadata fields
+
+
+### Documentation
+
+- Require merge commits, never squash
+
+
+
 ## [0.2.0] - 2026-07-21
 
 
